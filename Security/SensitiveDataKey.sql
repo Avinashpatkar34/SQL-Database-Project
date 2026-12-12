@@ -1,0 +1,5 @@
+﻿CREATE SYMMETRIC KEY [SensitiveDataKey]
+    AUTHORIZATION [dbo]
+    WITH ALGORITHM = AES_256
+    ENCRYPTION BY CERTIFICATE [SensitiveDataCert];
+

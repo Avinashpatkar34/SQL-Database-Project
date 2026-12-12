@@ -1,0 +1,5 @@
+﻿CREATE SEQUENCE [dbo].[OrderLineSequence]
+    AS BIGINT
+    START WITH 100
+    INCREMENT BY 10;
+
